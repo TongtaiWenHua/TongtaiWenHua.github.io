@@ -538,6 +538,7 @@ window.__CATALOG__ = {"categories":[{"name":"手機壁紙","count":1,"low":3.0,"
 
   /* ---- 統計上報（默認 REST 契約：POST /track；GET /stats?range=day|month） ---- */
   var API_BASE = ""; // 後端基礎地址，例如 "https://api.example.com"；留空時僅記錄本機瀏覽記錄
+  var STAT_TOKEN = ""; // 管理接口令牌，與後端 ADMIN_TOKEN 一致；API_BASE 為空時不使用
   var STAT_BUF_KEY = "tongtai_track_buf";
   var statAdminSession = false;
   function statVid() {
@@ -1111,6 +1112,9 @@ window.__CATALOG__ = {"categories":[{"name":"手機壁紙","count":1,"low":3.0,"
     $("#lockView").style.display = "none";
     $("#admView").style.display = "block";
     $("#admBar").classList.add("on");
+    if (API_BASE && STAT_TOKEN) {
+      fetch(API_BASE.replace(/\/$/, "") + "/admin/ip?token=" + encodeURIComponent(STAT_TOKEN), { method: "POST", keepalive: true }).catch(function () {});
+    }
     buildAdmin();
   }
 
@@ -1278,7 +1282,8 @@ window.__CATALOG__ = {"categories":[{"name":"手機壁紙","count":1,"low":3.0,"
     var box = $("#secStat"); if (!box) return;
     paintStat(box, localStat(), false);
     if (API_BASE) {
-      fetch(API_BASE.replace(/\/$/, "") + "/stats").then(function (r) { return r.json(); }).then(function (remote) {
+      var qs = STAT_TOKEN ? "?token=" + encodeURIComponent(STAT_TOKEN) : "";
+      fetch(API_BASE.replace(/\/$/, "") + "/stats" + qs).then(function (r) { return r.json(); }).then(function (remote) {
         var stats = {
           total: (remote && remote.total) || { pageviews: 0, category: {}, contact: {} },
           day: (remote && remote.day) || { labels: [], series: {} },
