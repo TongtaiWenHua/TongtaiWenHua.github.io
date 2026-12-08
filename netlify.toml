@@ -1,0 +1,4 @@
+# Netlify 站点配置：统计后端函数
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
