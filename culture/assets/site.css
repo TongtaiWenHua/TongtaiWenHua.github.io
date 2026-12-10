@@ -48,7 +48,7 @@ p{margin:0}
 /* ---------------- 顶部导航 ---------------- */
 .site-head{
   position:fixed;inset-block-start:0;inset-inline:0;z-index:60;
-  display:flex;align-items:center;gap:clamp(16px,3vw,44px);
+  display:flex;align-items:center;gap:clamp(14px,2.2vw,34px);
   padding:clamp(14px,2.2vw,26px) clamp(20px,4vw,52px);
   transition:background .4s var(--ease),padding .4s var(--ease),border-color .4s var(--ease);
   border-block-end:1px solid transparent;
@@ -62,7 +62,7 @@ p{margin:0}
 }
 .brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
 .brand img{width:clamp(118px,14vw,158px);height:auto;opacity:.95}
-.nav{display:flex;align-items:center;gap:clamp(14px,2.2vw,34px);margin-inline-start:auto}
+.nav{display:flex;align-items:center;gap:clamp(12px,1.7vw,26px);margin-inline-start:auto;min-width:0}
 .nav a{
   position:relative;font-size:14px;letter-spacing:.14em;color:var(--paper);
   opacity:.78;padding-block:6px;transition:opacity .3s var(--ease);
@@ -79,11 +79,12 @@ p{margin:0}
 
 .lang{display:flex;align-items:center;gap:2px;margin-inline-start:8px;border:1px solid var(--line);border-radius:999px;padding:3px}
 .lang button{
-  font-size:12px;letter-spacing:.06em;padding:4px 9px;border-radius:999px;color:var(--dim);
+  font-size:11.5px;letter-spacing:.04em;padding:4px 7px;border-radius:999px;color:var(--dim);
   transition:color .25s,background .25s;
 }
 .lang button:hover{color:var(--paper)}
 .lang button[aria-pressed="true"]{background:rgba(201,166,107,.18);color:var(--gold-2)}
+.lang button[data-lang="ar"]{padding-inline:10px;font-size:13px;line-height:1.2}
 
 .nav-toggle{display:none;width:42px;height:42px;margin-inline-start:auto;position:relative}
 .nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{
