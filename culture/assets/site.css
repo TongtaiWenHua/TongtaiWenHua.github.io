@@ -27,7 +27,46 @@ body{
   margin:0;background:var(--paper);color:var(--ink);
   font-family:var(--sans);font-size:16px;line-height:1.75;
   letter-spacing:.01em;-webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
+  overflow-x:hidden;position:relative;
+}
+/* ---------------- 底纹：三层，按页面层级切换，纯 CSS 零请求 ---------------- */
+/* 一级（首页）：横向纸帘纹更疏，左上偏金 */
+body[data-tone="1"]{
+  background-image:
+    repeating-linear-gradient(90deg,rgba(25,22,18,.013) 0 1px,transparent 1px 8px),
+    repeating-linear-gradient(0deg,rgba(25,22,18,.007) 0 1px,transparent 1px 11px),
+    radial-gradient(1100px 720px at 16% 4%,rgba(154,123,63,.05),transparent 62%),
+    radial-gradient(900px 620px at 84% 74%,rgba(120,108,88,.036),transparent 66%);
+  background-attachment:fixed;
+}
+/* 二级页：竖向细纹，暖光移到右下，与首页连贯但可辨认 */
+body[data-tone="2"]{
+  background-image:
+    repeating-linear-gradient(0deg,rgba(25,22,18,.012) 0 1px,transparent 1px 9px),
+    repeating-linear-gradient(90deg,rgba(25,22,18,.006) 0 1px,transparent 1px 13px),
+    radial-gradient(1000px 700px at 82% 12%,rgba(154,123,63,.042),transparent 64%),
+    radial-gradient(900px 640px at 14% 82%,rgba(110,100,84,.034),transparent 66%);
+  background-attachment:fixed;
+}
+/* 三级页（预留）：极淡斜纹 + 中性柔光 */
+body[data-tone="3"]{
+  background-image:
+    repeating-linear-gradient(45deg,rgba(25,22,18,.015) 0 1px,transparent 1px 9px),
+    radial-gradient(1000px 700px at 50% 8%,rgba(154,123,63,.04),transparent 66%),
+    radial-gradient(880px 620px at 50% 92%,rgba(110,100,84,.035),transparent 68%);
+  background-attachment:fixed;
+}
+/* 一层缓慢游移的柔光，让纸面一直“活”着（fixed + transform，不参与重排） */
+body::before{
+  content:"";position:fixed;inset:-18%;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(closest-side at 32% 34%,rgba(154,123,63,.05),transparent 72%),
+    radial-gradient(closest-side at 70% 64%,rgba(96,86,66,.04),transparent 74%);
+  animation:bgDrift 52s ease-in-out infinite alternate;
+}
+@keyframes bgDrift{
+  from{transform:translate3d(-1.6%,-1.2%,0) scale(1)}
+  to{transform:translate3d(2%,1.6%,0) scale(1.07)}
 }
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
@@ -117,7 +156,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.24;letter-spa
   position:relative;min-height:min(94svh,940px);
   display:flex;flex-direction:column;justify-content:flex-end;
   padding-block:clamp(30px,7vh,84px) 0;
-  background:linear-gradient(to bottom,var(--paper-3),var(--paper));
+  background:linear-gradient(to bottom,rgba(251,248,242,.62),rgba(250,247,241,0) 72%);
   overflow:hidden;
 }
 .hero-rail{
@@ -170,7 +209,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.24;letter-spa
 .scroll-cue::after{content:"";width:52px;height:1px;background:var(--line)}
 
 /* ---------------- 五个板块 ---------------- */
-.modules{background:var(--paper)}
+.modules{background:transparent}
 .module{padding-block:clamp(66px,9vw,132px);position:relative}
 .module + .module{border-block-start:1px solid var(--line-2)}
 .mod-grid{
@@ -208,7 +247,8 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.24;letter-spa
 
 /* ---------------- 二级页头 ---------------- */
 .phero{
-  border-block-end:1px solid var(--line-2);background:var(--paper-3);
+  border-block-end:1px solid var(--line-2);
+  background:linear-gradient(to bottom,rgba(251,248,242,.58),rgba(250,247,241,0));
   padding-block:clamp(38px,6.5vh,74px) clamp(30px,5vh,56px);
   display:grid;grid-template-columns:1.12fr .88fr;align-items:end;
   gap:clamp(24px,4vw,64px);
@@ -494,8 +534,8 @@ a.c-item[aria-disabled="true"]{cursor:default}
 
 /* 2. 板块：题跋逐行浮现（父级 .in 触发后按序错开） */
 .module-c .mod-head.reveal{opacity:1;transform:none}
-.module-c .mod-head > *{opacity:0;transform:translateY(15px);
-  transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.module-c .mod-head > *{opacity:0;transform:translateY(22px);
+  transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .module-c .mod-head.in > *{opacity:1;transform:none}
 .module-c .mod-head.in > .mod-no{transition-delay:.02s}
 .module-c .mod-head.in > .kicker{transition-delay:.11s}
@@ -504,12 +544,27 @@ a.c-item[aria-disabled="true"]{cursor:default}
 .module-c .mod-head.in > .body{transition-delay:.35s}
 .module-c .mod-head.in > .pills{transition-delay:.43s}
 
-/* 3. 图版：进入视口时轻微推近到位 */
-.module-c .mod-plate img{transform:scale(1.045);transition:transform 1.35s var(--ease)}
-.module-c .mod-plate.in img{transform:scale(1)}
-.module-c .mod-plate{transition:opacity .9s var(--ease)}
+/* 3. 图版：入场后转为极慢的呼吸式推拉，一直不停（纯 transform，GPU 合成） */
+@keyframes plateDrift{
+  from{transform:scale(1.004) translate3d(0,0,0)}
+  to{transform:scale(1.05) translate3d(0,-1.4%,0)}
+}
+.module-c .mod-plate img{animation:plateDrift 30s ease-in-out infinite alternate}
+.module-c .mod-plate{transition:opacity 1s var(--ease)}
 
-/* 4. 章节收束线：从左缓缓拉开 */
+/* 3b. 序号：描边由虚变实，随后极缓地呼吸 */
+@keyframes noBreath{from{opacity:.7}to{opacity:1}}
+.module-c .mod-head .mod-no{
+  -webkit-text-stroke-color:rgba(154,123,63,0);
+  transition:-webkit-text-stroke-color 1.3s var(--ease) .1s;
+}
+.module-c .mod-head.in .mod-no{
+  -webkit-text-stroke-color:var(--gold-soft);
+  animation:noBreath 9s ease-in-out .6s infinite alternate;
+}
+
+/* 4. 章节收束线：从左缓缓拉开，之后轻微明暗起伏 */
+@keyframes lineBreathe{from{opacity:.55}to{opacity:1}}
 .module-c .mod-cta{border-block-start-color:transparent;position:relative}
 .module-c .mod-cta::before{
   content:"";position:absolute;inset-block-start:-1px;inset-inline-start:0;
@@ -518,22 +573,46 @@ a.c-item[aria-disabled="true"]{cursor:default}
   transition:transform 1.1s var(--ease) .1s;
 }
 [dir="rtl"] .module-c .mod-cta::before{transform-origin:right}
-.module-c .mod-cta.in::before,.module-c .mod-head.in ~ .mod-cta::before{transform:scaleX(1)}
+.module-c .mod-cta.in::before,.module-c .mod-head.in ~ .mod-cta::before{
+  transform:scaleX(1);animation:lineBreathe 6.5s ease-in-out 1.4s infinite alternate;
+}
 
-/* 5. 二级页：页头图与标题 */
-.phero-media img{animation:plateIn 1.5s var(--ease) both}
+/* 4b. 首屏眉题前的细线：缓慢伸缩 */
+@keyframes rulePulse{from{transform:scaleX(.72)}to{transform:scaleX(1.08)}}
+.hero .eyebrow::before{transform-origin:inline-start;animation:rulePulse 7.5s ease-in-out infinite alternate}
+[dir="rtl"] .hero .eyebrow::before{transform-origin:right}
+
+/* 4c. “向下浏览”的细线：上下轻摆，提示可以继续滑 */
+@keyframes cueBob{from{transform:translateY(-2px)}to{transform:translateY(2px)}}
+.scroll-cue::after{animation:cueBob 3.6s ease-in-out infinite alternate}
+
+/* 5. 二级页：页头图缓慢推近，标题上浮 */
+@keyframes fadeOnly{from{opacity:0}to{opacity:1}}
+.phero-media{animation:fadeOnly 1s var(--ease) both}
+.phero-media img{animation:plateDrift 34s ease-in-out infinite alternate}
 .phero-inner{animation:riseIn .9s var(--ease) both;animation-delay:.1s}
 
 /* 6. 卡片/服务/联系项：轻微上浮（沿用 .reveal 的观察器，零新增 JS） */
 .card.reveal,.svc.reveal,.c-item.reveal,.stat.reveal{transform:translateY(14px)}
 .card.reveal.in,.svc.reveal.in,.c-item.reveal.in,.stat.reveal.in{transform:none}
 
+/* 7. 手机端：降低幅度、放慢速度，效果一样能看见，耗电更少 */
+@media (max-width:900px){
+  .hero-fig img{animation:drift 60s var(--ease) infinite alternate}
+  .module-c .mod-plate img{animation-duration:40s}
+  .phero-media img{animation-duration:46s}
+  body::before{animation-duration:72s}
+}
+
 @media (prefers-reduced-motion:reduce){
   .hero-text .eyebrow,.hero h1,.hero-text .hero-sub,.hero-fig,
   .hero-index .idx-link,.hero-index .scroll-cue,.phero-media img,.phero-inner{animation:none}
   .module-c .mod-head > *{opacity:1;transform:none;transition:none}
-  .module-c .mod-plate img{transform:none;transition:none}
-  .module-c .mod-cta::before{transform:none;transition:none}
+  .module-c .mod-plate img{transform:none;animation:none}
+  .module-c .mod-head .mod-no{-webkit-text-stroke-color:var(--gold-soft);animation:none}
+  .module-c .mod-cta::before{transform:none;transition:none;animation:none}
+  .hero .eyebrow::before,.scroll-cue::after{animation:none}
+  body::before{animation:none}
   .card.reveal,.svc.reveal,.c-item.reveal,.stat.reveal{transform:none}
 }
 
