@@ -393,20 +393,17 @@ a.c-item[aria-disabled="true"]{cursor:default}
 }
 
 @media (max-width:900px){
+  /* 中等宽度：分区导航保留在顶栏里（logo 右侧），语言切换推到最右 */
   .nav{
-    position:fixed;inset-block-start:0;inset-inline-end:0;z-index:70;
-    width:min(78vw,340px);height:100vh;
-    display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
-    gap:22px;padding:0 32px;margin:0;
-    background:var(--paper-2);border-inline-start:1px solid var(--line);
-    transform:translateX(100%);transition:transform .45s var(--ease);
+    display:flex;flex-direction:row;align-items:center;justify-content:flex-start;
+    gap:clamp(9px,2vw,20px);
+    margin-inline-start:clamp(10px,2.6vw,28px);
+    position:static;transform:none;
   }
-  [dir="rtl"] .nav{transform:translateX(-100%)}
-  body.menu-open .nav{transform:none}
-  .nav a{font-size:19px;letter-spacing:.08em;font-family:var(--serif)}
-  .nav-toggle{display:block}
-  .lang{margin-inline-start:auto;margin-inline-end:12px}
-  .site-head{gap:8px;padding-inline:18px}
+  .nav a{font-size:13px;letter-spacing:.06em;font-family:var(--sans)}
+  .nav-toggle{display:none}
+  .lang{margin-inline-start:auto;margin-inline-end:0}
+  .site-head{gap:0;padding-inline:18px}
 
   .hero{min-height:0;padding-block:clamp(24px,5vh,48px) 0}
   .hero-rail{display:none}
@@ -439,6 +436,24 @@ a.c-item[aria-disabled="true"]{cursor:default}
   .contact-grid{grid-template-columns:repeat(2,1fr)}
   .foot-grid{grid-template-columns:1fr 1fr;gap:26px}
   .foot-brand{grid-column:1 / -1}
+}
+
+@media (max-width:600px){
+  /* 手机宽度：导航回到右侧抽屉，语言切换贴左右侧 */
+  .nav{
+    position:fixed;inset-block-start:0;inset-inline-end:0;z-index:70;
+    width:min(78vw,320px);height:100vh;
+    display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+    gap:22px;padding:0 32px;margin:0;
+    background:var(--paper-2);border-inline-start:1px solid var(--line);
+    transform:translateX(100%);transition:transform .45s var(--ease);
+  }
+  [dir="rtl"] .nav{transform:translateX(-100%)}
+  body.menu-open .nav{transform:none}
+  .nav a{font-size:19px;letter-spacing:.08em;font-family:var(--serif)}
+  .nav-toggle{display:block}
+  .lang{margin-inline-start:auto;margin-inline-end:12px}
+  .site-head{gap:8px}
 }
 
 @media (max-width:520px){
