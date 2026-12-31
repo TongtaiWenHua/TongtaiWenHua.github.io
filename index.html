@@ -1767,6 +1767,25 @@ window.TT_TR = {
 
   var NEW = ["ar", "vi", "ru", "de", "fr"];
   var ALL = ["mix", "zhcn", "zhtw", "en", "ar", "vi", "ru", "de", "fr"];
+  // 下拉只提供 8 种语言；mix（繁英双语对照）已下线，仅用于识别旧链接/旧存储并归一到具体语言
+  var MENU_LANGS = ["zhcn", "zhtw", "en", "ar", "vi", "ru", "de", "fr"];
+  function detectDefault() {
+    try {
+      var n = (navigator.language || "zh-CN").toLowerCase();
+      if (n.indexOf("ar") === 0) return "ar";
+      if (n.indexOf("vi") === 0) return "vi";
+      if (n.indexOf("ru") === 0) return "ru";
+      if (n.indexOf("de") === 0) return "de";
+      if (n.indexOf("fr") === 0) return "fr";
+      if (n.indexOf("en") === 0) return "en";
+      if (n.indexOf("zh-tw") === 0 || n.indexOf("zh-hk") === 0 || n.indexOf("zh-mo") === 0 || n.indexOf("zh-hant") === 0) return "zhtw";
+      if (n.indexOf("zh") === 0) return "zhcn";
+    } catch (e) {}
+    return "zhcn";
+  }
+  function normalizeLang(code) {
+    return (code && MENU_LANGS.indexOf(code) >= 0) ? code : detectDefault();
+  }
   var NAMES = {
     mix: "双语对照（原页面）", zhcn: "简体中文", zhtw: "繁體中文", en: "English",
     ar: "العربية", vi: "Tiếng Việt", ru: "Русский", de: "Deutsch", fr: "Français"
@@ -1824,8 +1843,12 @@ window.TT_TR = {
   }
   function curLang() {
     var a = api();
-    if (a.LANG && a.LANG.mode) return a.LANG.mode;
-    return localStorage.getItem("tongtai_lang") || "mix";
+    var m = a.LANG && a.LANG.mode;
+    if (m && MENU_LANGS.indexOf(m) >= 0) return m;
+    var stored = null;
+    try { stored = localStorage.getItem("tongtai_lang"); } catch (e) {}
+    if (stored && MENU_LANGS.indexOf(stored) >= 0) return stored;
+    return detectDefault();
   }
 
   /* ---------- 构建译文映射 ---------- */
@@ -2036,7 +2059,7 @@ window.TT_TR = {
     history.replaceState(null, "", u.toString());
   }
   function setLang(code) {
-    if (ALL.indexOf(code) < 0) code = "mix";
+    code = normalizeLang(code);
     try { localStorage.setItem("tongtai_lang", code); } catch (e) {}
     try { updateUrl(code); } catch (e) {}
     /* 译文层为 DOM 替换式，整页重载可让原站按新语言全新渲染，避免阿语等译文残留 */
@@ -2075,15 +2098,13 @@ window.TT_TR = {
   function updateMenu() {
     var l = curLang();
     var nameEl = document.getElementById("ttLangName");
-    if (nameEl) nameEl.textContent = (l === "mix" ? MIX_SHORT[l] : NAMES[l]) || l;
+    if (nameEl) nameEl.textContent = NAMES[l] || l;
     if (currentBtn) currentBtn.setAttribute("aria-expanded", menu && !menu.hidden ? "true" : "false");
     qsa("#ttLangMenu [data-lang]").forEach(function (b) {
       var code = b.getAttribute("data-lang");
       var on = code === l;
       b.setAttribute("aria-selected", on ? "true" : "false");
       b.classList.toggle("on", on);
-      var nm = b.querySelector(".tt-lm-name");
-      if (nm && code === "mix") nm.textContent = MIX_FULL[l] || NAMES.mix;
     });
   }
 
@@ -2106,15 +2127,14 @@ window.TT_TR = {
     menu.setAttribute("role", "listbox");
     menu.setAttribute("aria-label", "Language");
     menu.hidden = true;
-    ALL.forEach(function (code) {
+    MENU_LANGS.forEach(function (code) {
       var b = document.createElement("button");
       b.type = "button";
       b.setAttribute("role", "option");
       b.setAttribute("data-lang", code);
-      if (code === "mix") b.className = "tt-lm-mix";
       var nm = document.createElement("span");
       nm.className = "tt-lm-name";
-      nm.textContent = code === "mix" ? MIX_FULL[curLang()] : NAMES[code];
+      nm.textContent = NAMES[code];
       var cd = document.createElement("span");
       cd.className = "tt-lm-code";
       cd.textContent = CODES[code];
@@ -2146,25 +2166,28 @@ window.TT_TR = {
     try {
       var p = new URLSearchParams(location.search).get("lang");
       if (!p) return null;
-      if (URL2INT[p]) return URL2INT[p];
-      var low = p.toLowerCase();
-      if (URL2INT[low]) return URL2INT[low];
-      if (ALL.indexOf(p) >= 0) return p;       // 兼容直接传内部码 zhcn/zhtw/en/ar/.../mix
-      if (ALL.indexOf(low) >= 0) return low;
+      var code = URL2INT[p] || URL2INT[p.toLowerCase()] || null;
+      if (!code) {
+        if (ALL.indexOf(p) >= 0) code = p;      // 兼容直接传内部码 zhcn/zhtw/en/ar/...
+        else if (ALL.indexOf(p.toLowerCase()) >= 0) code = p.toLowerCase();
+      }
+      if (code === "mix") return null;           // 双语对照已下线：旧 ?lang=mix 视为未指定
+      return code;
     } catch (e) {}
     return null;
   }
-  function initUrlLang() {
-    var code = readUrlLang();
-    if (!code) return false;
-    var a = api();
-    if (a.LANG && a.LANG.mode !== code) {
-      a.LANG.mode = code;
-      try { localStorage.setItem("tongtai_lang", code); } catch (e) {}
-      return true;
-    }
+  /* 优先级：URL ?lang= > 本地存储（旧 mix 忽略并迁移）> 浏览器语言（简体兜底） */
+  function resolveLang() {
+    var urlCode = readUrlLang();
+    var stored = null;
+    try { stored = localStorage.getItem("tongtai_lang"); } catch (e) {}
+    var code = urlCode || ((stored && MENU_LANGS.indexOf(stored) >= 0) ? stored : null) || detectDefault();
+    code = normalizeLang(code);
     try { localStorage.setItem("tongtai_lang", code); } catch (e) {}
-    return false;
+    var a = api();
+    var changed = !!(a.LANG && a.LANG.mode !== code);
+    if (changed && a.LANG) a.LANG.mode = code;
+    return { code: code, changed: changed };
   }
 
   function injectCss() {
@@ -2203,9 +2226,9 @@ window.TT_TR = {
 
   function boot() {
     injectCss();
-    var urlChanged = initUrlLang();
+    var resolved = resolveLang();
     buildMenu();
-    if (urlChanged) {
+    if (resolved.changed) {
       var a = api();
       if (a.renderAll) { try { a.renderAll(); } catch (e) {} }
     }
