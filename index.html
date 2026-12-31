@@ -1032,6 +1032,7 @@ window.__CATALOG__ = {"categories":[{"name":"手機壁紙","count":1,"low":3.0,"
   });
   renderAll();
   trackStat("pageview", "home");
+try { window.__TT = { LANG: LANG, renderAll: renderAll, openProduct: openProduct, toast: toast, get cur(){ return cur; } }; } catch (e) { window.__TT_ERR = String((e && e.message) || e); }
 
   /* ============ 管理：WebAuthn（Windows Hello） ============ */
   var KEY = "tongtai_admin_cred";
@@ -1543,6 +1544,680 @@ window.__CATALOG__ = {"categories":[{"name":"手機壁紙","count":1,"low":3.0,"
     setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 400);
   }
 })();
+</script>
+
+<!-- TT-I18N8-20261231a -->
+<script>
+/* ===TT_I18N8_DATA===
+/* 通泰文化产品站 五语译文数据（ar/vi/ru/de/fr）
+   行格式：[繁体原文, ar, vi, ru, de, fr]
+   专名（Qimen Dunjia / Tai Sui / Cinnabar / Hetian / PayPal 等）保留通行拼音或英文。 */
+window.TT_TR = {
+  cat: [
+    ["手機壁紙", "خلفية الهاتف", "Hình nền điện thoại", "Обои для телефона", "Handy-Hintergründe", "Fonds d’écran"],
+    ["掛飾", "معلقات", "Đồ treo trang trí", "Подвески", "Anhänger", "Breloques à suspendre"],
+    ["手鐲手環手串", "أساور وخواتم المعصم", "Vòng tay & lắc tay", "Браслеты", "Armbänder & Reifen", "Bracelets"],
+    ["私人定製", "طلب خاص", "Đặt riêng theo yêu cầu", "Индивидуальный заказ", "Maßanfertigung", "Sur mesure"],
+    ["能量玉牌", "لوحات اليشم للطاقة", "Bài ngọc năng lượng", "Энергетические жетоны из нефрита", "Energie-Jade-Anhänger", "Plaques de jade énergétiques"],
+    ["配飾", "إكسسوارات", "Phụ kiện", "Аксессуары", "Accessoires", "Accessoires"],
+    ["擺件", "قطع للعرض", "Đồ trang trí để bàn", "Декоративные предметы", "Dekoobjekte", "Objets de décoration"],
+    ["水晶球", "كرات الكريستال", "Quả cầu pha lê", "Хрустальные шары", "Kristallkugeln", "Sphères en cristal"]
+  ],
+  item: [
+    ["手機壁紙・一對一定製", "خلفية هاتف مخصصة حسب الطلب", "Hình nền điện thoại thiết kế riêng 1-1", "Обои для телефона с индивидуальным дизайном", "Handy-Hintergrund, individuell gefertigt", "Fond d’écran sur mesure, en duo"],
+    ["福祿車包掛飾", "تعليقة فو لو للسيارة والحقيبة", "Khánh Phúc Lộc treo xe và túi", "Подвеска «Фу-лу» для авто и сумки", "Fu-Lu-Anhänger für Auto und Tasche", "Breloque Fu-Lu pour voiture et sac"],
+    ["卷軸掛曆", "Lịch cuộn treo tường", "Lịch treo dạng cuộn", "Настенный календарь-свиток", "Scroll-Kalender zum Aufhängen", "Calendrier-rouleau à suspendre"],
+    ["扎基拉姆硃砂掛墜", "قلادة زاجي لامو من السينابار", "Mặt dây chuyền Chu Sa Zhaji Lhamo", "Подвеска Джаки Лхамо из киновари", "Zhaji-Lhamo-Cinnabar-Anhänger", "Pendentif Zhaji Lhamo en cinabre"],
+    ["雷擊棗木掛墜", "قلادة خشب العناب المصعوق بالبرق", "Mặt dây chuyền gỗ táo tàu bị sét đánh", "Подвеска из дерева зизифуса, поражённого молнией", "Blitzgeschlagener Jujube-Holz-Anhänger", "Pendentif en bois de jujubier frappé par la foudre"],
+    ["手繪卷軸掛飾", "تعليقة cuộn vẽ tay", "Đồ treo cuộn tranh vẽ tay", "Расписной свиток-подвеска ручной работы", "Handbemalter Scroll-Anhänger", "Breloque-rouleau peinte à la main"],
+    ["97%純陽硃砂", "سينابار يانغ نقي 97٪", "Chu Sa Thuần Dương 97%", "Киноварь «Чистый Ян» 97%", "97 % reines Yang-Cinnabar", "Cinabre Yang pur à 97 %"],
+    ["生肖化太歲手串", "سوار تحلل تاي سوي حسب البرج", "Vòng tay hóa Thái Tuế theo con giáp", "Браслет «Тай Суй» по знаку зодиака", "Zodiac-Tai-Sui-Armband", "Bracelet Tai Sui du zodiaque"],
+    ["雷擊棗木玉手串", "سوار خشب العناب المصعوق واليشم", "Vòng gỗ táo tàu sét đánh và ngọc", "Браслет из молниевого зизифуса и нефрита", "Blitz-Jujube-Holz-und-Jade-Armband", "Bracelet bois de jujubier foudroyé et jade"],
+    ["祥雲手串-龍鳳眸珠", "سوار السحب الميمونة - خرز عين التنين والفينيكس", "Vòng mây lành - hạt mắt long phượng", "Браслет «Благословенные облака» с бусиной дракона и феникса", "Glückswolken-Armband, Drachen-Phönix-Perle", "Bracelet Nuages auspices, perle Dragon-Phénix"],
+    ["和田玉白鶴童子聚氣養身潤心手串", "سوار اليشم الأبيض من خوتان بتصميم طائر الكركي والطفل لجمع الطاقة", "Vòng ngọc Hòa Điền trắng hạc trắng đồng tử tụ khí dưỡng thân", "Браслет из белого нефрита Хотана с журавлём и мальчиком, для энергии и гармонии", "Hetian-Weißjade-Armband mit Kranich und Kind", "Bracelet en jade blanc de Hetian, grue et enfant"],
+    ["雷擊棗木108顆多寶手串", "سوار 108 خرزة من خشب العناب المصعوق والأحجار", "Vòng 108 hạt đa bảo gỗ táo tàu sét đánh", "Браслет из 108 бусин молниевого зизифуса и самоцветов", "108-Perlen-Multiedelstein-Armband aus Blitz-Jujube", "Bracelet 108 perles en jujubier foudroyé et pierres"],
+    ["青金石安神手串", "سوار اللازورد لتهدئة النفس", "Vòng lapis lazuli an thần", "Браслет из лазурита для спокойствия", "Lapislazuli-Beruhigungsarmband", "Bracelet apaisant en lapis-lazuli"],
+    ["黑驢蹄金蟾守財手串", "سوار حافر الحمار الأسود والضفدع الذهبي لحفظ الثروة", "Vòng móng lừa đen và cóc vàng giữ tài", "Браслет из чёрного копыта осла и золотой жабы для сохранения богатства", "Schwarz-Eselhuf-und-Goldkröte-Reichtumsarmband", "Bracelet sabot d’âne noir et crapaud d’or, gardien de richesse"],
+    ["水晶手串", "سوار كريستال", "Vòng tay pha lê", "Хрустальный браслет", "Kristallarmband", "Bracelet en cristal"],
+    ["碧玉木屬手串", "سوار اليشم الأخضر بعنصر الخشب", "Vòng ngọc bích hành Mộc", "Браслет из яшмы стихии Дерева", "Jasper-Holz-Element-Armband", "Bracelet en jaspe, élément Bois"],
+    ["新疆和田玉手串", "سوار يشم خوتان من شينجيانغ", "Vòng ngọc Hòa Điền Tân Cương", "Браслет из нефрита Хотана (Синьцзян)", "Xinjiang-Hetian-Jade-Armband", "Bracelet en jade de Hetian (Xinjiang)"],
+    ["景震劍手鐲（女款）", "سوار سيف جينغ تشن (نسائي)", "Lắc tay kiếm Cảnh Chấn (nữ)", "Браслет-меч Цзинчжэнь (женский)", "Jingzhen-Schwert-Reif (Damen)", "Bracelet-épée Jingzhen (femme)"],
+    ["景震劍手鐲（男款）", "سوار سيف جينغ تشن (رجالي)", "Lắc tay kiếm Cảnh Chấn (nam)", "Браслет-меч Цзинчжэнь (мужской)", "Jingzhen-Schwert-Reif (Herren)", "Bracelet-épée Jingzhen (homme)"],
+    ["硃砂配飾", "إكسسوار سينابار", "Phụ kiện Chu Sa", "Киновариный аксессуар", "Cinnabar-Accessoire", "Accessoire en cinabre"],
+    ["兒童配飾", "إكسسوار للأطفال", "Phụ kiện trẻ em", "Детский аксессуар", "Kinder-Accessoire", "Accessoire enfant"],
+    ["手機背卡", "بطاقة خلفية للهاتف", "Thẻ lưng điện thoại", "Карточка на заднюю панель телефона", "Handy-Rückkarte", "Carte arrière pour téléphone"],
+    ["硃砂白玉吉祥墜", "قلادة سينابار ويشم أبيض للحظ", "Mặt dây Chu Sa ngọc trắng cát tường", "Подвеска из киновари и белого нефрита на удачу", "Cinnabar-Weißjade-Glücksanhänger", "Pendentif chance en cinabre et jade blanc"],
+    ["硃砂白玉平安墜", "قلادة سينابار ويشم أبيض للسلامة", "Mặt dây Chu Sa ngọc trắng bình an", "Подвеска «Мир и благополучие» из киновари и белого нефрита", "Cinnabar-Weißjade-Friedensanhänger", "Pendentif Paix en cinabre et jade blanc"],
+    ["硃砂白玉無憂墜", "قلادة سينابار ويشم أبيض بلا هموم", "Mặt dây Chu Sa ngọc trắng vô ưu", "Подвеска «Без забот» из киновари и белого нефрита", "Cinnabar-Weißjade-Sorglos-Anhänger", "Pendentif Sérénité en cinabre et jade blanc"],
+    ["硃砂雷霆祈願順遂掛飾", "تعليقة سينابار البرق للدعاء بالتوفيق", "Đồ treo Chu Sa lôi đình cầu thuận lợi", "Подвеска «Гром и молитва» из киновари", "Cinnabar-Donner-Segen-Anhänger", "Breloque tonnerre et vœux en cinabre"],
+    ["棗木吉祥把玩掛飾", "تعليقة خشب العناب الميمونة للعب باليد", "Đồ treo cầm tay gỗ táo tàu may mắn", "Ручной оберег из зизифуса на удачу", "Jujube-Holz-Glücks-Handschmeichler", "Breloque à manipuler en bois de jujubier"],
+    ["手繪招財掛墜", "قلادة جذب الثروة مرسومة يدوياً", "Mặt dây chiêu tài vẽ tay", "Расписной амулет для привлечения богатства", "Handbemalter Reichtumsanhänger", "Pendentif prospérité peint à la main"],
+    ["和田玉平安扣", "قرص السلام من يشم خوتان", "Khóa bình an ngọc Hòa Điền", "Нефритовый диск мира (пинанькоу) Хотана", "Hetian-Jade-Friedensscheibe", "Disque de paix en jade de Hetian"],
+    ["硃砂兒童配飾", "إكسسوار أطفال من السينابار", "Phụ kiện trẻ em Chu Sa", "Детский киновариный амулет", "Cinnabar-Kinderanhänger", "Breloque enfant en cinabre"],
+    ["九尾狐姻緣掛墜", "قلادة الثعلبة ذات التسعة ذيول للزواج", "Mặt dây hồ ly chín đuôi về nhân duyên", "Подвеска «Девятихвостая лиса» для любви", "Neunschwanzfuchs-Liebesanhänger", "Pendentif Renard à neuf queues, amour"],
+    ["護身招財戒", "خاتم الحماية وجذب الثروة", "Nhẫn hộ thân chiêu tài", "Кольцо-оберег для защиты и богатства", "Schutz- und Reichtumsring", "Bague de protection et prospérité"],
+    ["偏財掛墜", "قلادة الثروة العرضية", "Mặt dây thiên tài (lộc bất ngờ)", "Подвеска для неожиданного дохода", "Windfall-Anhänger", "Pendentif de la chance financière"],
+    ["如意鎖脖掛", "قلادة قفل الروي", "Dây chuyền khóa như ý", "Ожерелье-замок «Жуи»", "Ruyi-Schloss-Halskette", "Collier cadenas Ruyi"],
+    ["粉水晶水滴耳墜", "أقراط وردية بشكل قطرة من الكريستال الوردي", "Bông tai giọt nước thạch anh hồng", "Серьги-капли из розового кварца", "Rosenquarz-Tropfenohrringe", "Boucles d’oreilles goutte en quartz rose"],
+    ["粉水晶脖掛", "قلادة الكريستال الوردي", "Dây chuyền thạch anh hồng", "Ожерелье из розового кварца", "Rosenquarz-Halskette", "Collier en quartz rose"],
+    ["手繪描金財神吊墜", "قلادة إله الثروة المرسوم بالذهب يدوياً", "Mặt dây Thần Tài vẽ tay dát vàng", "Расписной золотой амулет Бога Богатства", "Handbemalter vergoldeter Reichtumsgott-Anhänger", "Pendentif Dieu de la Richesse peint et doré"],
+    ["文昌塔吊墜-學業順遂", "قلادة برج ونتشانغ للتفوق الدراسي", "Mặt dây tháp Văn Xương cầu học hành thuận lợi", "Подвеска «Пагода Вэньчан» для учёбы", "Wenchang-Pagoden-Anhänger fürs Studium", "Pendentif pagode Wenchang pour les études"],
+    ["玉化雷擊棗木葫蘆", "قرع خشب العناب المصعوق المتحول إلى يشب", "Hồ lô gỗ táo tàu sét đánh hóa ngọc", "Тыква из окаменевшего молниевого зизифуса", "Versteinerte Blitz-Jujube-Kürbis", "Gourde en jujubier foudroyé pétri de jade"],
+    ["手作編號茶杯", "كوب شاي يدوي مرقّم", "Chén trà thủ công đánh số", "Ручная нумерованная чайная чашка", "Handgefertigte nummerierte Teetasse", "Tasse à thé numérotée faite main"],
+    ["道長手繪", "لوحة مرسومة بخط اليد من الراهب الطاوي", "Tác phẩm vẽ tay của đạo trưởng", "Ручная роспись даосского мастера", "Handgemalt vom Dao-Meister", "Peint à la main par le maître taoïste"],
+    ["掛軸", "لوحة معلقة", "Tranh treo dạng trục", "Свиток для подвешивания", "Hängende Rolle", "Rouleau suspendu"],
+    ["鎮宅擺件", "قطعة لحماية المنزل", "Đồ trấn trạch", "Оберег для дома", "Haus-Schutz-Dekoobjekt", "Objet de protection du foyer"],
+    ["紅碧玉納吉旺運吉祥擺件", "كرة اليشم الأحمر لجذب الحظ والازدهار", "Vật phẩm hồng bích ngọc nạp cát vượng vận", "Красная яшма «Привлечение удачи»", "Rote-Jasper-Glücks-Sphäre", "Sphère de prospérité en jaspe rouge"],
+    ["綠螢石旺宅順遂擺件", "كرة الفلوريت الأخضر لانسجام المنزل", "Vật phẩm fluorit xanh vượng trạch thuận lợi", "Зелёный флюорит для гармонии дома", "Grüner-Fluorit-Harmonie-Sphäre", "Sphère d’harmonie en fluorite verte"],
+    ["黃水晶開運聚財擺件", "كرة السيترين لفتح الحظ وجمع الثروة", "Vật phẩm thạch anh vàng khai vận tụ tài", "Цитрин «Удача и богатство»", "Citrin-Glücks- und Reichtums-Sphäre", "Sphère de prospérité en citrine"],
+    ["黑曜石鎮宅擺件", "كرة الأوبسيديان لحماية المنزل", "Vật phẩm hắc diệu thạch trấn trạch", "Обсидиан для защиты дома", "Obsidian-Haus-Schutz-Sphäre", "Sphère de protection en obsidienne"]
+  ],
+  note: [
+    ["依你的照片、機型與風格一對一繪製；下單前請先私訊確認尺寸與交付格式。", "يُرسم حسب صورتك وطراز هاتفك وأسلوبك بشكل فردي؛ يُرجى مراسلتنا أولاً لتأكيد المقاس وصيغة التسليم قبل الطلب.", "Vẽ riêng theo ảnh, dòng máy và phong cách của bạn; vui lòng nhắn tin xác nhận kích thước và định dạng giao nhận trước khi đặt.", "Рисуется индивидуально по вашему фото, модели телефона и стилю; перед заказом подтвердите размер и формат доставки в личных сообщениях.", "Individuell nach Foto, Handymodell und Stil gezeichnet; bitte vor der Bestellung Größe und Lieferformat per Nachricht bestätigen.", "Dessiné sur mesure selon votre photo, votre modèle et votre style ; merci de confirmer la taille et le format de livraison avant commande."],
+    ["樣式與尺寸依需求訂製。", "يُصنع التصميم والمقاس حسب الطلب.", "Kiểu dáng và kích thước đặt theo nhu cầu.", "Стиль и размер изготавливаются по запросу.", "Stil und Größe werden nach Wunsch gefertigt.", "Style et taille personnalisés selon vos besoins."],
+    ["杯身直徑約90mm · 杯高約為5mm · 每一個杯子都有標號，獨一無二", "قطر الكوب نحو 90 مم · ارتفاعه نحو 5 مم · كل كوب يحمل رقماً فريداً ولا يتكرر", "Đường kính thân chén khoảng 90mm · chiều cao khoảng 5mm · mỗi chén đều có số hiệu, độc nhất vô nhị", "Диаметр чашки около 90 мм · высота около 5 мм · каждая чашка имеет номер и уникальна", "Durchmesser ca. 90 mm · Höhe ca. 5 mm · jede Tasse ist nummeriert und einzigartig", "Diamètre environ 90 mm · hauteur environ 5 mm · chaque tasse est numérotée et unique"]
+  ],
+  svc: [
+    ["事物諮詢", "大小事務，一事一問", null,
+      ["استشارة في مسألة", "Tư vấn mọi việc", "Консультация по вопросу", "Sachberatung", "Consultation sur une question"],
+      ["أمور كبيرة وصغيرة، سؤال واحد لكل مسألة", "Mọi việc lớn nhỏ, một câu hỏi cho mỗi vấn đề", "Любые дела: один вопрос — один ответ", "Große und kleine Angelegenheiten, eine Frage pro Thema", "Toutes affaires, une question par sujet"], null],
+    ["基礎命理", "常規命理報告，終身命運基礎預測", null,
+      ["قراءة مصيرية أساسية", "Tử vi cơ bản", "Базовая нумерология", "Grundlegende Schicksalsanalyse", "Analyse de base"],
+      ["تقرير مصيري عادي مع تنبؤ أساسي بمسار الحياة", "Báo cáo tử vi thông thường, dự báo cơ bản về vận mệnh trọn đời", "Стандартный отчёт с базовым прогнозом судьбы на всю жизнь", "Regulärer Schicksalsbericht mit grundlegender Lebensprognose", "Rapport standard avec prévision de base sur toute la vie"], null],
+    ["宅院看詢", "身前事後預測調理", null,
+      ["معاينة المنزل والعقار", "Xem nhà ở & bất động sản", "Осмотр дома и недвижимости", "Haus- und Grundstücksberatung", "Étude du logement et du lieu"],
+      ["تنبؤ وتنظيم للأمور الحالية واللاحقة في المكان", "Dự đoán và điều chỉnh sự việc trước và sau trong không gian", "Прогноз и коррекция текущих и будущих дел в пространстве", "Vorhersage und Ausgleich der gegenwärtigen und künftigen Lage im Raum", "Prévision et harmonisation des enjeux présents et à venir du lieu"], null],
+    ["全面命理", "全面命理報告，終身命運基礎預測", null,
+      ["قراءة مصيرية شاملة", "Tử vi toàn diện", "Полная нумерология", "Umfassende Schicksalsanalyse", "Analyse complète"],
+      ["تقرير مصيري شامل مع تنبؤ أساسي بمسار الحياة", "Báo cáo tử vi toàn diện, dự báo cơ bản vận mệnh trọn đời", "Полный отчёт с базовым прогнозом судьбы на всю жизнь", "Umfassender Bericht mit grundlegender Lebensprognose", "Rapport complet avec prévision de base sur toute la vie"], null],
+    ["終身預測", "終身命運預測+奇門總體規劃", null,
+      ["تنبؤ مدى الحياة", "Dự báo trọn đời", "Прогноз на всю жизнь", "Lebensprognose", "Prévision à vie"],
+      ["تنبؤ بالقدر مدى الحياة + تخطيط عام بـ «تشيمين دونجيا»", "Dự báo vận mệnh trọn đời + hoạch định tổng thể bằng Kỳ Môn", "Прогноз судьбы на всю жизнь + общее планирование по Цимень Дунцзя", "Lebensprognose + Gesamtplanung nach Qimen Dunjia", "Prévision à vie + planification globale par Qimen Dunjia"], null],
+    ["通話諮詢", "奇門遁甲、塔羅占卜", "現場起局 + 文字報告 + 7 天追問",
+      ["استشارة عبر مكالمة", "Tư vấn qua cuộc gọi", "Консультация по звонку", "Live-Gesprächsberatung", "Consultation par appel"],
+      ["تشيمين دونجيا وتنبؤ التارو", "Kỳ Môn Độn Giáp, bói tarot", "Цимень Дунцзя и гадание на таро", "Qimen Dunjia und Tarot-Legung", "Qimen Dunjia et tarot"],
+      ["إعداد اللوحة مباشرة + تقرير مكتوب + متابعة لمدة 7 أيام", "Lập cục trực tiếp + báo cáo văn bản + hỏi lại trong 7 ngày", "Живое построение карты + письменный отчёт + 7 дней уточнений", "Live-Chart + schriftlicher Bericht + 7 Tage Nachfragen", "Chart en direct + rapport écrit + 7 jours de suivi"]],
+    ["私人定製", "全方位全面報告+通話", "每月限 2 位",
+      ["طلب خاص", "Đặt riêng", "Индивидуальный заказ", "Private Maßanfertigung", "Commande privée"],
+      ["تقرير شامل كامل + مكالمة", "Báo cáo toàn diện + cuộc gọi", "Полный всесторонний отчёт + звонок", "Umfassender Bericht + Gespräch", "Rapport complet + appel"],
+      ["يُقبل عدد محدود: عميلان شهرياً", "Giới hạn 2 khách mỗi tháng", "Не более 2 клиентов в месяц", "Auf 2 Kunden pro Monat begrenzt", "Limité à 2 clients par mois"]]
+  ],
+  pay: [
+    ["PayPal", "依該筆交易的金額與品項編號生成一次性付款連結，效期 24 小時；買方可用信用卡或 PayPal 餘額支付，無需註冊。",
+      ["PayPal", "PayPal", "PayPal", "PayPal", "PayPal"],
+      ["يُنشأ رابط دفع لمرة واحدة وفق مبلغ العملية ورمز الصنف، صالح لمدة 24 ساعة؛ يمكن للمشتري الدفع ببطاقة ائتمان أو رصيد PayPal دون تسجيل.", "Tạo liên kết thanh toán một lần theo số tiền và mã sản phẩm của giao dịch, hiệu lực 24 giờ; người mua có thể trả bằng thẻ tín dụng hoặc số dư PayPal, không cần đăng ký.", "Одноразовая ссылка на оплату создаётся по сумме и коду товара, действительна 24 часа; покупатель может оплатить картой или балансом PayPal без регистрации.", "Ein einmaliger Zahlungslink wird nach Betrag und Artikelcode erstellt, 24 Stunden gültig; Zahlung per Kreditkarte oder PayPal-Guthaben ohne Anmeldung möglich.", "Un lien de paiement unique est généré selon le montant et le code de l’article, valable 24 h ; le paiement par carte ou solde PayPal est possible sans inscription."]],
+    ["銀行轉帳 / 電匯", "台灣、香港、東南亞客戶可選本地轉帳或電匯，確認訂單後提供收款帳戶資料。",
+      ["تحويل بنكي / حوالة برقية", "Chuyển khoản ngân hàng / Telegraphic Transfer", "Банковский перевод / телеграфный перевод", "Banküberweisung / Auslandsüberweisung", "Virement bancaire / télétraitement"],
+      ["يمكن لعملاء تايوان وهونغ كونغ وجنوب شرق آسيا اختيار التحويل المحلي أو الحوالة البرقية؛ تُقدَّم بيانات الحساب بعد تأكيد الطلب.", "Khách hàng Đài Loan, Hồng Kông, Đông Nam Á có thể chọn chuyển khoản nội địa hoặc điện chuyển tiền; thông tin tài khoản nhận sẽ được cung cấp sau khi xác nhận đơn.", "Клиенты Тайваня, Гонконга и Юго-Восточной Азии могут выбрать локальный или телеграфный перевод; реквизиты предоставляются после подтверждения заказа.", "Kunden aus Taiwan, Hongkong und Südostasien können lokale Überweisung oder Auslandsüberweisung wählen; die Kontodaten werden nach Auftragsbestätigung mitgeteilt.", "Les clients de Taïwan, Hong Kong et d’Asie du Sud-Est peuvent choisir le virement local ou le télétraitement ; les coordonnées sont fournies après confirmation."]],
+    ["微信 / 支付寶", "中國大陸客戶可用，確認訂單後提供收款碼。",
+      ["ويتشات / ألي باي", "WeChat / Alipay", "WeChat / Alipay", "WeChat / Alipay", "WeChat / Alipay"],
+      ["متاح لعملاء البر الرئيسي للصين؛ يُقدَّم رمز الدفع بعد تأكيد الطلب.", "Dùng được cho khách hàng Trung Quốc đại lục; mã nhận tiền sẽ được cung cấp sau khi xác nhận đơn.", "Доступно клиентам материкового Китая; код для оплаты выдаётся после подтверждения заказа.", "Für Kunden auf dem chinesischen Festland verfügbar; der Zahlungscode wird nach Auftragsbestätigung bereitgestellt.", "Disponible pour les clients de Chine continentale ; le code de paiement est fourni après confirmation."]]
+  ],
+  ct: [
+    ["電郵", "回覆約 1 個工作日",
+      ["البريد الإلكتروني", "Email", "Эл. почта", "E-Mail", "E-mail"],
+      ["الرد خلال يوم عمل واحد تقريباً", "Phản hồi trong khoảng 1 ngày làm việc", "Ответ примерно за 1 рабочий день", "Antwort innerhalb von ca. 1 Werktag", "Réponse sous environ 1 jour ouvré"]],
+    ["WhatsApp", "名稱 TongtaiWENHUA",
+      ["WhatsApp", "WhatsApp", "WhatsApp", "WhatsApp", "WhatsApp"],
+      ["الاسم: TongtaiWENHUA", "Tên: TongtaiWENHUA", "Имя: TongtaiWENHUA", "Name: TongtaiWENHUA", "Nom : TongtaiWENHUA"]],
+    ["LINE", "以電話號碼搜尋加入好友",
+      ["LINE", "LINE", "LINE", "LINE", "LINE"],
+      ["ابحث برقم الهاتف لإضافة صديق", "Tìm bằng số điện thoại để kết bạn", "Найти по номеру телефона и добавить в друзья", "Per Telefonnummer suchen und hinzufügen", "Rechercher par numéro de téléphone et ajouter"]],
+    ["微信", "用戶名 TongtaiCC",
+      ["ويتشات", "WeChat", "WeChat", "WeChat", "WeChat"],
+      ["اسم المستخدم: TongtaiCC", "Tên người dùng: TongtaiCC", "Имя пользователя: TongtaiCC", "Benutzername: TongtaiCC", "Identifiant : TongtaiCC"]]
+  ],
+  tx: [
+    ["band.d", "تختلف تكاليف الشحن حسب الوجهة، لذلك لا يُسبق إعداد أي رابط دفع في هذا الموقع. يُؤكَّد أولاً رمز الصنف والمخزون والمقاس والشحن، ثم يُنشأ الرابط بالمبلغ المحدد ويطابق ملاحظة الطلب لتسهيل المطابقة.", "Phí vận chuyển khác nhau theo điểm đến, nên không có liên kết thanh toán nào được đặt sẵn trên trang. Mã sản phẩm, tồn kho, kích thước và vận chuyển được xác nhận trước; sau đó liên kết được tạo với số tiền chính xác và khớp ghi chú đơn hàng để đối chiếu.", "Стоимость доставки зависит от направления, поэтому на сайте заранее не создаётся ни одной ссылки на оплату. Сначала подтверждаются код товара, наличие, размер и доставка, затем формируется ссылка на точную сумму, совпадающую с примечанием заказа для сверки.", "Die Versandkosten variieren je nach Zielort, daher werden auf dieser Seite keine Zahlungslinks vorab hinterlegt. Artikelcode, Bestand, Größe und Versand werden zuerst bestätigt; danach wird der Link mit dem genauen Betrag erstellt und entspricht der Bestellnotiz zur einfachen Abgleichung.", "Les frais de livraison varient selon la destination, aucun lien de paiement n’est donc prédéfini sur le site. Le code article, le stock, la taille et l’expédition sont d’abord confirmés ; le lien est ensuite créé pour le montant exact et correspond à la note de commande pour faciliter le rapprochement."],
+    ["band.t", "يُنشأ رابط دفع منفصل لكل معاملة", "Mỗi giao dịch được tạo một liên kết thanh toán riêng", "Для каждой сделки создаётся отдельная ссылка на оплату", "Für jede Transaktion wird ein eigener Zahlungslink erstellt", "Un lien de paiement spécifique est généré pour chaque transaction"],
+    ["cols.note", "تذكير من تونغتاي للثقافة: جميع القطع في هذا الموقع عناصر لموازنة الطاقة، وبعضها يصاحبه عملية تنظيم. يُرجى الاستفسار قبل الاختيار وعدم الطلب عشوائياً تجنباً لتعارضه مع احتياجك.", "Nhắc nhở của Thông Thái Văn Hóa: mọi vật phẩm trên trang đều là đồ vật điều hòa năng lượng, một số kèm theo quá trình điều chỉnh. Vui lòng hỏi trước khi chọn, không đặt hàng mù quáng để tránh xung đột với nhu cầu của bạn.", "Напоминание Tongtai Wenhua: все предметы на сайте — средства энергетического баланса, некоторые сопровождаются процессом настройки. Пожалуйста, проконсультируйтесь перед выбором и не заказывайте вслепую, чтобы не противоречить вашим потребностям.", "Hinweis von Tongtai Wenhua: Alle Objekte auf dieser Seite dienen dem Energieausgleich; einige werden mit einem Abstimmungsprozess begleitet. Bitte vor der Auswahl anfragen und nicht blind bestellen, um Konflikte mit Ihren Bedürfnissen zu vermeiden.", "Rappel de Tongtai Wenhua : tous les objets du site sont des articles d’équilibrage énergétique, certains s’accompagnent d’un processus d’ajustement. Renseignez-vous avant de choisir et ne commandez pas à l’aveugle afin d’éviter tout conflit avec vos besoins."],
+    ["cols.title", "الفئات", "Danh mục", "Категории", "Kategorien", "Collections"],
+    ["ct.note", "اختر الطريقة الأسهل لك", "Hãy chọn cách thuận tiện nhất cho bạn", "Выберите наиболее удобный для вас способ", "Wählen Sie die für Sie bequemste Art", "Choisissez le moyen le plus pratique pour vous"],
+    ["ct.title", "تواصل معنا", "Liên hệ", "Контакты", "Kontakt", "Contact"],
+    ["dt.ask.d", "القراءة أولاً: استفسر واختر قبل الطلب، واختر قطعة تناسب احتياجك الشخصي.", "Dịch vụ là gốc: vui lòng hỏi và chọn trước khi đặt; hãy chọn vật phẩm phù hợp với nhu cầu của riêng bạn.", "Сначала консультация: спрашивайте и выбирайте до заказа; подбирайте предмет под свои нужды.", "Erst beraten lassen: vor der Bestellung anfragen und wählen; ein Objekt aussuchen, das zu Ihren eigenen Bedürfnissen passt.", "La consultation d’abord : renseignez-vous et choisissez avant de commander ; choisissez un objet adapté à vos besoins."],
+    ["dt.ask.t", "استفسر قبل الطلب", "Vui lòng hỏi trước khi đặt", "Проконсультируйтесь перед заказом", "Vor der Bestellung anfragen", "Renseignez-vous avant de commander"],
+    ["foot.brand", "تونغتاي للثقافة", "Thông Thái Văn Hóa · Tongtai Wenhua", "Тунтай Вэньхуа", "Tongtai Wenhua", "Tongtai Wenhua"],
+    ["hero.sub", "تعتمد تونغتاي للثقافة على تشيمين دونجيا وعلم التارو والنجوم كأساس: استشارات مصيرية فردية، تدعمها قطع يمكن اقتناؤها طويلاً. اطلب بعد الاستشارة عبر الإنترنت، مع توصيل دولي سريع.", "Thông Thái Văn Hóa lấy Kỳ Môn Độn Giáp và chiêm tinh tarot làm cơ sở: tư vấn tử vi 1-1, kèm theo những vật phẩm có thể gìn giữ lâu dài. Đặt hàng sau khi tư vấn trực tuyến, giao hàng chuyển phát quốc tế.", "Tongtai Wenhua опирается на Цимень Дунцзя, таро и астрологию: личные консультации по судьбе с предметами, которые можно хранить долго. Заказ после онлайн-консультации, международная экспресс-доставка.", "Tongtai Wenhua arbeitet auf Grundlage von Qimen Dunjia, Tarot und Astrologie: persönliche Schicksalsberatung, ergänzt durch langfristig behaltene Objekte. Bestellung nach Online-Beratung, internationaler Expressversand.", "Tongtai Wenhua s’appuie sur Qimen Dunjia, le tarot et l’astrologie : consultations individuelles, complétées par des objets à conserver longtemps. Commande après consultation en ligne, livraison express internationale."],
+    ["hero.tag", "الحظ · المصير · تشيمين دونجيا", "Khí vận · Tử vi · Kỳ Môn Độn Giáp", "Удача · Судьба · Цимень Дунцзя", "Schicksal · Lesekunst · Qimen Dunjia", "Destin · Voyance · Qimen Dunjia"],
+    ["hero.title", "اعرف قدرك، فقف راسخاً\nوليستقر قلبك في مكانه", "Biết mệnh mà đứng vững\nTâm có nơi quy về", "Познай судьбу и стой твёрдо\nПусть сердце обретёт пристань", "Erkenne dein Schicksal und stehe fest\nDein Herz finde seinen Ort", "Connais ton destin et tiens ferme\nQue ton cœur trouve sa place"],
+    ["m1.d", "تُنقل طرق القراءة واستخدام القطع داخل سلسلة واحدة. لكل قطعة أساسها الخاص؛ لا قصص مختلقة.", "Phương pháp luận và cách dùng vật phẩm được truyền lại trong cùng một dòng truyền thừa. Mỗi món có căn cứ riêng, không có câu chuyện bịa đặt.", "Методы чтения и использование предметов передаются в одной линии. У каждой вещи есть своё основание; никаких выдуманных историй.", "Die Lesemethoden und die Verwendung der Objekte werden in einer Linie weitergegeben. Jedes Stück hat seine eigene Grundlage; keine erfundenen Geschichten.", "Les méthodes de lecture et l’usage des objets se transmettent au sein d’une même lignée. Chaque pièce a son propre fondement ; aucune histoire inventée."],
+    ["m1.t", "النسب", "Truyền thừa", "Преемственность", "Linie", "Lignée"],
+    ["m2.d", "ننظر إلى سؤالك أولاً ثم ننصحك. إذا كان شيء غير مناسب لك، نقول ذلك بصراحة دون ضغط. القراءات تُقدَّم بحرية ولا تُفرض.", "Trước hết chúng tôi xem câu hỏi của bạn, rồi mới tư vấn. Nếu điều gì không phù hợp, chúng tôi nói thẳng, không ép buộc. Dịch vụ随缘, không cưỡng cầu.", "Сначала мы разбираем ваш вопрос, затем даём совет. Если что-то вам не подходит, мы прямо говорим об этом и не навязываем. Чтения предлагаются свободно, без давления.", "Wir prüfen zuerst Ihre Frage und beraten dann. Passt etwas nicht zu Ihnen, sagen wir das klar und ohne Druck. Lesungen werden frei angeboten, nie erzwungen.", "Nous examinons d’abord votre question, puis conseillons. Si quelque chose ne vous convient pas, nous le disons franchement, sans pousser. Les consultations sont offertes librement, jamais imposées."],
+    ["m2.t", "الحكم", "Phán đoán", "Суждение", "Urteil", "Jugement"],
+    ["m3.d", "الصور فعلية للقطعة. يُوضَّح المقاس والمادة والمخزون والشحن قبل الطلب، ويُنشأ رابط الدفع لكل معاملة.", "Ảnh chụp thật của vật phẩm. Kích thước, chất liệu, tồn kho và vận chuyển được làm rõ trước khi đặt; liên kết thanh toán được tạo theo từng đơn.", "Фотографии реального предмета. Размер, материал, наличие и доставка уточняются до заказа; ссылка на оплату создаётся на каждую сделку.", "Fotos zeigen den tatsächlichen Artikel. Größe, Material, Bestand und Versand werden vor der Bestellung geklärt; der Zahlungslink wird pro Transaktion erstellt.", "Les photos représentent l’objet réel. Taille, matière, stock et livraison sont précisés avant commande ; le lien de paiement est généré par transaction."],
+    ["m3.t", "الصنعة", "Chất lượng", "Мастерство", "Handwerk", "Savoir-faire"],
+    ["mis.note", "الطاقة هي الدليل، والعودة إلى المصدر والتوازن هو الطريقة، والقطع دعم", "Lấy năng lượng dẫn dắt, quy nguyên nạp khí điều hòa làm phương pháp, vật phẩm là trợ giúp", "Энергия — ориентир, возвращение к истоку и баланс — метод, предметы — опора", "Energie als Leitfaden, Rückkehr zum Ursprung und Ausgleich als Methode, Objekte als Unterstützung", "L’énergie comme fil conducteur, le retour à la source et l’équilibrage comme méthode, les objets comme soutien"],
+    ["mis.title", "طريقة عملنا", "Cách chúng tôi làm việc", "Как мы работаем", "Unsere Arbeitsweise", "Notre méthode"],
+    ["obj.note", "لمزيد من القطع، يرجى التواصل معنا للاستفسار.", "Để xem thêm vật phẩm, vui lòng liên hệ để hỏi.", "По поводу других предметов, пожалуйста, свяжитесь с нами.", "Für weitere Objekte kontaktieren Sie uns bitte.", "Pour plus d’objets, contactez-nous."],
+    ["obj.title", "القطع", "Đông phương khí vật", "Предметы", "Objekte", "Objets"],
+    ["pay.note", "لا نتواصل ولا نستلم الدفع إلا عبر القنوات الرسمية المذكورة في هذه الصفحة. يُصدر كل رابط دفع فردياً بعد تأكيد الطلب وينتهي خلال 24 ساعة. تحقق عبر قناة رسمية قبل الدفع لأي رابط غير مطلوب.", "Chúng tôi chỉ liên hệ và nhận thanh toán qua các kênh chính thức được liệt kê trên trang. Mỗi liên kết thanh toán được phát hành riêng sau khi đơn được xác nhận, hiệu lực 24 giờ. Vui lòng xác minh qua kênh chính thức trước khi thanh toán bất kỳ liên kết lạ nào.", "Мы связываемся и принимаем оплату только через официальные каналы на этой странице. Каждая ссылка выдаётся индивидуально после подтверждения заказа и действует 24 часа. Проверяйте через официальный канал перед оплатой любой неожиданной ссылки.", "Wir kontaktieren und kassieren nur über die auf dieser Seite genannten offiziellen Kanäle. Jeder Zahlungslink wird nach Auftragsbestätigung individuell ausgestellt und ist 24 Stunden gültig. Prüfen Sie jeden unerbetenen Link vor der Zahlung über einen offiziellen Kanal.", "Nous ne contactons et ne recevons les paiements que via les canaux officiels indiqués sur cette page. Chaque lien est émis individuellement après confirmation et expire sous 24 h. Vérifiez via un canal officiel avant de payer tout lien non sollicité."],
+    ["pay.title", "الدفع والشحن", "Thanh toán & vận chuyển", "Оплата и доставка", "Zahlung und Versand", "Paiement et livraison"],
+    ["step1.d", "سجّل رمز القطعة أو الخدمة (TT-/TS-) وأخبرنا بالكمية.", "Ghi lại mã vật phẩm hoặc dịch vụ (TT-/TS-) cùng số lượng.", "Запишите код предмета или услуги (TT-/TS-) и сообщите количество.", "Notieren Sie den Artikel- oder Servicecode (TT-/TS-) und nennen Sie die Menge.", "Notez le code article ou service (TT-/TS-) et indiquez la quantité."],
+    ["step1.t", "اختر القطعة", "Chọn sản phẩm", "Выберите товар", "Artikel wählen", "Choisir l’article"],
+    ["step2.d", "نتحقق من المخزون والمقاس وطريقة التسليم والشحن، ثم نرد بالمبلغ النهائي بالدولار الأمريكي.", "Chúng tôi kiểm tra tồn kho, kích thước, phương thức giao và vận chuyển, rồi phản hồi số tiền cuối cùng bằng USD.", "Мы проверяем наличие, размер, способ доставки и стоимость, затем сообщаем итоговую сумму в долларах США.", "Wir prüfen Bestand, Größe, Lieferart und Versand und antworten mit dem Endbetrag in USD.", "Nous vérifions le stock, la taille, le mode de livraison et l’expédition, puis répondons avec le montant final en USD."],
+    ["step2.t", "تأكيد العرض", "Xác nhận báo giá", "Подтверждение расчёта", "Angebot bestätigen", "Confirmer le devis"],
+    ["step3.d", "يُنشأ رابط دفع PayPal لمرة واحدة بالمبلغ والرمز، صالح لمدة 24 ساعة.", "Tạo liên kết thanh toán PayPal một lần theo số tiền và mã, hiệu lực 24 giờ.", "Одноразовая ссылка PayPal формируется по сумме и коду, действует 24 часа.", "Ein einmaliger PayPal-Zahlungslink wird für Betrag und Code erstellt, 24 Stunden gültig.", "Un lien de paiement PayPal unique est généré pour le montant et le code, valable 24 h."],
+    ["step3.t", "إنشاء الرابط", "Tạo liên kết", "Создать ссылку", "Link erstellen", "Générer le lien"],
+    ["svc.more", "لمزيد من الخدمات، يرجى التواصل معنا للاستفسار.", "Để xem thêm dịch vụ, vui lòng liên hệ.", "По дополнительным услугам, пожалуйста, свяжитесь с нами.", "Für weitere Services kontaktieren Sie uns bitte.", "Pour plus de services, contactez-nous."],
+    ["svc.note", "تسليم عبر الإنترنت · يُرتَّب خلال 48 ساعة من الدفع", "Giao trực tuyến · sắp xếp trong vòng 48 giờ sau khi thanh toán", "Онлайн-доставка · очередь в течение 48 часов после оплаты", "Online-Lieferung · Termin innerhalb von 48 Stunden nach Zahlung", "Livraison en ligne · planification sous 48 h après paiement"],
+    ["svc.title", "القراءات والاستشارات", "Dịch vụ tư vấn", "Гадания и консультации", "Lesungen und Beratungen", "Lectures et consultations"]
+  ],
+  ui: [
+    ["admin", "إدارة", "Quản trị", "Админ", "Admin", "Admin"],
+    ["badge", "استفسر قبل الطلب", "Vui lòng hỏi trước khi đặt", "Проконсультируйтесь перед заказом", "Vor der Bestellung anfragen", "Renseignez-vous avant de commander"],
+    ["copy", "نسخ", "Sao chép", "Копировать", "Kopieren", "Copier"],
+    ["cta", "استفسر قبل الطلب", "Hỏi trước khi đặt", "Запросить до заказа", "Vor der Bestellung anfragen", "Se renseigner avant de commander"],
+    ["fact1v", "شحن دولي مع رقم تتبع", "Chuyển phát quốc tế, có mã theo dõi", "Международная доставка с трекингом", "Internationaler Versand mit Sendungsverfolgung", "Livraison internationale suivie"],
+    ["fact2k", "48 ساعة", "48 giờ", "48 часов", "48 Stunden", "48 heures"],
+    ["fact2v", "تأكيد ترتيب الاستشارة", "Xác nhận thứ tự tư vấn", "Очередь консультации подтверждена", "Beratungsreihenfolge bestätigt", "File d’attente confirmée"],
+    ["hero.obj", "شاهد القطع", "Xem vật phẩm", "Смотреть предметы", "Objekte ansehen", "Voir les objets"],
+    ["hero.svc", "شاهد الخدمات", "Xem dịch vụ", "Смотреть услуги", "Services ansehen", "Voir les services"],
+    ["ln", "استشارة LINE", "Tư vấn LINE", "Консультация в LINE", "LINE-Beratung", "Conseil LINE"],
+    ["mail", "اكتب لنا", "Gửi thư hỏi", "Написать письмо", "E-Mail schreiben", "Écrire un e-mail"],
+    ["nav.contact", "تواصل", "Liên hệ", "Контакты", "Kontakt", "Contact"],
+    ["nav.objs", "القطع", "Vật phẩm", "Предметы", "Objekte", "Objets"],
+    ["nav.pay", "الدفع", "Thanh toán", "Оплата", "Zahlung", "Paiement"],
+    ["nav.svc", "الخدمات", "Dịch vụ", "Услуги", "Services", "Services"],
+    ["noteDefault", "الصور فعلية للقطعة. يُؤكَّد المقاس والمادة والمخزون والشحن عبر الرسائل قبل الدفع.", "Ảnh chụp thật. Kích thước, chất liệu, tồn kho và vận chuyển được xác nhận qua tin nhắn trước khi thanh toán.", "Фотографии реального предмета. Размер, материал, наличие и доставка подтверждаются сообщением до оплаты.", "Fotos zeigen den tatsächlichen Artikel. Größe, Material, Bestand und Versand werden vor der Zahlung per Nachricht bestätigt.", "Les photos sont réelles. Taille, matière, stock et livraison sont confirmés par message avant paiement."],
+    ["open", "فتح", "Mở", "Открыть", "Öffnen", "Ouvrir"],
+    ["paybtn", "طرق الدفع", "Phương thức thanh toán", "Способы оплаты", "Zahlungsarten", "Modes de paiement"],
+    ["placeholder", "الصورة قادمة قريباً", "Ảnh đang được bổ sung", "Фото скоро появится", "Foto folgt", "Photo à venir"],
+    ["svcCta", "راسلنا للتأكيد", "Nhắn tin để xác nhận", "Написать для подтверждения", "Nachricht zur Bestätigung", "Message pour confirmer"],
+    ["wa", "استشارة WhatsApp", "Tư vấn WhatsApp", "Консультация в WhatsApp", "WhatsApp-Beratung", "Conseil WhatsApp"]
+  ],
+  misc: [
+    ["查看全部服務", "عرض كل الخدمات", "Xem tất cả dịch vụ", "Все услуги", "Alle Services anzeigen", "Voir tous les services"],
+    ["收起服務", "إخفاء الخدمات", "Thu gọn dịch vụ", "Свернуть услуги", "Services einklappen", "Réduire les services"],
+    ["查看更多 →", "عرض المزيد →", "Xem thêm →", "Показать ещё →", "Mehr anzeigen →", "Voir plus →"],
+    ["收起 →", "طي →", "Thu gọn →", "Свернуть →", "Einklappen →", "Réduire →"],
+    ["私訊確認", "راسلنا للتأكيد", "Nhắn tin xác nhận", "Написать для подтверждения", "Nachricht zur Bestätigung", "Message pour confirmer"],
+    ["確認後生成連結", "يُنشأ الرابط بعد التأكيد", "Tạo liên kết sau khi xác nhận", "Ссылка создаётся после подтверждения", "Link nach Bestätigung erstellt", "Lien généré après confirmation"],
+    ["開啟", "فتح", "Mở", "Открыть", "Öffnen", "Ouvrir"],
+    ["複製", "نسخ", "Sao chép", "Копировать", "Kopieren", "Copier"],
+    ["WhatsApp 諮詢", "استشارة WhatsApp", "Tư vấn WhatsApp", "Консультация в WhatsApp", "WhatsApp-Beratung", "Conseil WhatsApp"],
+    ["LINE 諮詢", "استشارة LINE", "Tư vấn LINE", "Консультация в LINE", "LINE-Beratung", "Conseil LINE"],
+    ["寫信詢問", "اكتب لنا", "Gửi thư hỏi", "Написать письмо", "E-Mail schreiben", "Écrire un e-mail"],
+    ["圖片待補", "الصورة قيد الإضافة", "Đang bổ sung ảnh", "Фото будет добавлено", "Bild folgt", "Image à venir"],
+    ["實物照片待補", "صورة المنتج قيد الإضافة", "Đang bổ sung ảnh thật", "Фото реального предмета будет добавлено", "Originalfoto folgt", "Photo réelle à venir"],
+    ["版權所有", "جميع الحقوق محفوظة", "Bảo lưu mọi quyền", "Все права защищены", "Alle Rechte vorbehalten", "Tous droits réservés"],
+    ["Line：", "LINE : ", "LINE: ", "LINE: ", "LINE: ", "LINE : "],
+    ["面議", "حسب الطلب", "Thỏa thuận", "По договорённости", "Auf Anfrage", "Sur demande"],
+    ["請諮詢後下單", "استفسر قبل الطلب", "Vui lòng hỏi trước khi đặt", "Проконсультируйтесь перед заказом", "Vor der Bestellung anfragen", "Renseignez-vous avant de commander"],
+    ["照片為實物拍攝。尺寸、材質、庫存與配送方式請私訊確認，確認後我們提供報價與付款連結。", "الصور فعلية للقطعة. يُؤكَّد المقاس والمادة والمخزون والشحن عبر الرسائل قبل الدفع، وبعد التأكيد نقدّم عرض السعر ورابط الدفع.", "Ảnh chụp thật. Kích thước, chất liệu, tồn kho và phương thức vận chuyển được xác nhận qua tin nhắn trước khi thanh toán; sau khi xác nhận chúng tôi sẽ gửi báo giá và liên kết thanh toán.", "Фотографии реального предмета. Размер, материал, наличие и способ доставки подтверждаются сообщением до оплаты; после подтверждения мы предоставим расчёт и ссылку на оплату.", "Fotos zeigen den tatsächlichen Artikel. Größe, Material, Bestand und Versandart werden vor der Zahlung per Nachricht bestätigt; nach der Bestätigung erhalten Sie Angebot und Zahlungslink.", "Les photos représentent l’objet réel. Taille, matière, stock et mode de livraison sont confirmés par message avant paiement ; après confirmation, nous fournissons le devis et le lien de paiement."]
+  ],
+  tpl: [
+    ["copied", "تم النسخ: ", "Đã sao chép: ", "Скопировано: ", "Kopiert: ", "Copié : "],
+    ["mailSubject", "استفسار: {name}", "Hỏi về: {name}", "Запрос: {name}", "Anfrage: {name}", "Demande : {name}"],
+    ["mailBody", "أرغب في الاستفسار عن «{name}» ({price})", "Tôi muốn hỏi về «{name}» ({price})", "Хочу узнать о «{name}» ({price})", "Ich möchte mich erkundigen: «{name}» ({price})", "Je souhaite me renseigner sur « {name} » ({price})"],
+    ["from", "من ", "Từ ", "от ", "ab ", "à partir de "],
+    ["hour", "ساعة", "giờ", "час", "Stunde", "heure"],
+    ["sku", "الرقم: ", "Mã: ", "№ ", "Nr. ", "N° "],
+    ["skuPending", "الرقم قيد التعيين", "Mã đang chờ cấp", "Номер присваивается", "Nr. ausstehend", "N° en attente"]
+  ]
+};
+
+</script>
+<script>
+/* ===TT_I18N8_RT===
+/* 通泰文化产品站 八语下拉 + ar/vi/ru/de/fr 译文层（零侵入，可整段移除回滚） */
+(function () {
+  "use strict";
+  if (window.__TT_I18N8_LOADED__) return;
+  window.__TT_I18N8_LOADED__ = true;
+
+  var NEW = ["ar", "vi", "ru", "de", "fr"];
+  var ALL = ["mix", "zhcn", "zhtw", "en", "ar", "vi", "ru", "de", "fr"];
+  var NAMES = {
+    mix: "双语对照（原页面）", zhcn: "简体中文", zhtw: "繁體中文", en: "English",
+    ar: "العربية", vi: "Tiếng Việt", ru: "Русский", de: "Deutsch", fr: "Français"
+  };
+  var CODES = { mix: "MX", zhcn: "ZH", zhtw: "ZH", en: "EN", ar: "AR", vi: "VI", ru: "RU", de: "DE", fr: "FR" };
+  var HTML_LANG = { mix: "zh-Hant", zhcn: "zh-Hans", zhtw: "zh-Hant", en: "en", ar: "ar", vi: "vi", ru: "ru", de: "de", fr: "fr" };
+  var URL2INT = {
+    "zh-Hans": "zhcn", "zh-CN": "zhcn", "zh-sg": "zhcn", "zh-Hant": "zhtw", "zh-TW": "zhtw", "zh-HK": "zhtw",
+    zh: "zhtw", "zh-cn": "zhcn", "zh-tw": "zhtw", en: "en", "en-US": "en", ar: "ar", vi: "vi", ru: "ru", de: "de", fr: "fr",
+    mix: "mix", bilingual: "mix", original: "mix"
+  };
+  var INT2URL = { mix: "mix", zhcn: "zh-Hans", zhtw: "zh-Hant", en: "en", ar: "ar", vi: "vi", ru: "ru", de: "de", fr: "fr" };
+  var MIX_SHORT = {
+    mix: "双语对照", zhcn: "双语对照", zhtw: "雙語對照", en: "Bilingual",
+    ar: "ثنائي اللغة", vi: "Song ngữ", ru: "Двуязычно", de: "Zweisprachig", fr: "Bilingue"
+  };
+  var MIX_FULL = {
+    mix: "双语对照（繁中＋英文·原页面）", zhcn: "双语对照（繁中＋英文·原页面）", zhtw: "雙語對照（繁中＋英文·原頁面）",
+    en: "Bilingual (Traditional Chinese + English)",
+    ar: "ثنائي اللغة (صيني تقليدي + إنجليزي)", vi: "Song ngữ (Trung phồn + Anh)",
+    ru: "Двуязычный (трад. китайский + англ.)", de: "Zweisprachig (Trad. Chinesisch + Englisch)",
+    fr: "Bilingue (chinois traditionnel + anglais)"
+  };
+  var TITLES = {
+    mix: "通泰文化 · 奇門 · 星象",
+    zhcn: "通泰文化 · 奇门 · 星象",
+    zhtw: "通泰文化 · 奇門 · 星象",
+    en: "Tongtai Wenhua · Qimen Dunjia · Astrology",
+    ar: "تونغتاي وينهوا · تشيمين دونجيا · علم التنجيم",
+    vi: "Thông Thái Văn Hóa · Kỳ Môn Độn Giáp · Chiêm Tinh",
+    ru: "Тунтай Вэньхуа · Цимэнь Дунцзя · Астрология",
+    de: "Tongtai Wenhua · Qimen Dunjia · Astrologie",
+    fr: "Tongtai Wenhua · Qimen Dunjia · Astrologie"
+  };
+
+  var EN_SPANS = ".tx-en,.nm-en,.hero-en,.hero-sub-en,.btn-en,.step-en,.band-en,.svc-en,.pay-en,.ct-k-en,.ct-sub-en,.fact-en,.svc-desc-en,.svc-remark-en,.dt-note-en,.foot-en,.mis-d-en,.step-d-en,.pay-desc-en";
+  var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEXTAREA: 1, INPUT: 1, SELECT: 1, OPTION: 1 };
+  var SUB_KEYS = { "版權所有": 1, "Line：": 1 };
+
+  function qsa(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function isNew(l) { return NEW.indexOf(l) >= 0; }
+
+  /* 原站 IIFE 闭包内暴露的钩子（构建时注入）；缺失时回退全局 */
+  function api() {
+    if (window.__TT) return window.__TT;
+    return {
+      LANG: window.LANG, renderAll: window.renderAll, openProduct: window.openProduct,
+      toast: window.toast, get cur() { return window.cur; }
+    };
+  }
+  function curLang() {
+    var a = api();
+    if (a.LANG && a.LANG.mode) return a.LANG.mode;
+    return localStorage.getItem("tongtai_lang") || "mix";
+  }
+
+  /* ---------- 构建译文映射 ---------- */
+  var TR = window.TT_TR || {};
+  var MAP = {}, TX = {}, UI = {}, TPL = {};
+  NEW.forEach(function (l) {
+    var i = NEW.indexOf(l);
+    MAP[l] = {}; TX[l] = {}; UI[l] = {}; TPL[l] = {};
+    function rows(k) { (TR[k] || []).forEach(function (r) { if (r && r[0] != null) MAP[l][r[0]] = r[i + 1]; }); }
+    ["cat", "item", "note", "misc"].forEach(rows);
+    (TR.svc || []).forEach(function (r) {
+      MAP[l][r[0]] = r[3][i];
+      if (r[1]) MAP[l][r[1]] = r[4][i];
+      if (r[2] && r[5]) MAP[l][r[2]] = r[5][i];
+    });
+    (TR.pay || []).forEach(function (r) {
+      MAP[l][r[0]] = r[2][i];
+      if (r[1]) MAP[l][r[1]] = r[3][i];
+    });
+    (TR.ct || []).forEach(function (r) {
+      MAP[l][r[0]] = r[2][i];
+      if (r[1]) MAP[l][r[1]] = r[3][i];
+    });
+    (TR.tx || []).forEach(function (r) { TX[l][r[0]] = r[i + 1]; });
+    (TR.ui || []).forEach(function (r) { UI[l][r[0]] = r[i + 1]; });
+    (TR.tpl || []).forEach(function (r) { TPL[l][r[0]] = r[i + 1]; });
+  });
+
+  function setPrimary(el, v) {
+    var kept = [];
+    qsa(EN_SPANS, el).forEach(function (s) { kept.push(s); });
+    el.textContent = v;
+    kept.forEach(function (s) { el.appendChild(s); });
+  }
+
+  function syncHtml(l) {
+    document.documentElement.setAttribute("lang", HTML_LANG[l] || "zh-Hant");
+    document.documentElement.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
+    if (document.body) document.body.setAttribute("data-lang", l);
+  }
+
+  function applyKeys(l) {
+    if (!isNew(l)) return;
+    qsa("[data-tx]").forEach(function (el) {
+      var k = el.getAttribute("data-tx");
+      if (!k || /\.en$/.test(k)) return;
+      var v = TX[l][k];
+      if (v == null) return;
+      if (k === "hero.title" && v.indexOf("\n") >= 0) {
+        var kept = [];
+        qsa(EN_SPANS, el).forEach(function (s) { kept.push(s); });
+        el.innerHTML = esc(v).replace(/\n/g, "<br>");
+        kept.forEach(function (s) { el.appendChild(s); });
+      } else {
+        setPrimary(el, v);
+      }
+    });
+    qsa("[data-ui]").forEach(function (el) {
+      var k = el.getAttribute("data-ui");
+      var v = UI[l][k];
+      if (v != null) setPrimary(el, v);
+    });
+  }
+
+  function translateTree(root, l) {
+    if (!isNew(l) || !root) return;
+    var map = MAP[l], tpl = TPL[l];
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (node) {
+        var p = node.parentElement;
+        if (!p) return NodeFilter.FILTER_REJECT;
+        if (SKIP_TAGS[p.tagName]) return NodeFilter.FILTER_REJECT;
+        if (p.closest && p.closest('#adm,#lockView,#ttLangMenu')) return NodeFilter.FILTER_REJECT;
+        if (p.closest && p.closest(EN_SPANS)) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+
+    nodes.forEach(function (node) {
+      var raw = node.nodeValue;
+      if (!raw || !raw.trim()) return;
+      var t = raw, handled = false;
+
+      if (/US\$/.test(t) && /起/.test(t)) {
+        t = t.replace(/\s*起\s*$/, "").replace(/^\s+|\s+$/g, "");
+        t = tpl.from + t;
+        handled = true;
+      } else if (/US\$/.test(t) && /小時|小时/.test(t)) {
+        t = t.replace(/小時|小时/g, tpl.hour);
+        handled = true;
+      }
+
+      if (!handled) {
+        /* 仅当整个节点就是“編號 TT-033 / 編號 待編”这类编号标签时才替换；
+           句中出现“編號”（如“追蹤編號”“品項編號”“手作編號茶杯”）一律交给整段译文匹配。 */
+        var skuLead = (t.match(/^\s*/) || [""])[0];
+        var skuTrail = (t.match(/\s*$/) || [""])[0];
+        var skuCore = t.replace(/^\s+|\s+$/g, "");
+        var skuM = skuCore.match(/^(?:編號|编号)\s*[:：]?\s*((?:TT|TS)-[A-Za-z0-9]+|待編|待编|pending)?\s*$/i);
+        if (skuM) {
+          var code = (skuM[1] || "").trim();
+          if (!code || code === "待編" || code === "待编" || /^pending$/i.test(code)) {
+            t = skuLead + tpl.skuPending + skuTrail;
+          } else {
+            t = skuLead + tpl.sku + code + skuTrail;
+          }
+          handled = true;
+        }
+      }
+
+      if (handled) { node.nodeValue = t; return; }
+
+      var norm = raw.replace(/\s+/g, " ").trim();
+      if (map[norm] != null) {
+        var lead = (raw.match(/^\s*/) || [""])[0];
+        var trail = (raw.match(/\s*$/) || [""])[0];
+        node.nodeValue = lead + map[norm] + trail;
+        return;
+      }
+
+      var out = raw, hit = false;
+      Object.keys(SUB_KEYS).forEach(function (k) {
+        if (out.indexOf(k) >= 0 && map[k] != null) { out = out.split(k).join(map[k]); hit = true; }
+      });
+      if (hit) node.nodeValue = out;
+    });
+
+    qsa("[alt],[title],[placeholder]", root).forEach(function (el) {
+      ["alt", "title", "placeholder"].forEach(function (a) {
+        var v = el.getAttribute(a);
+        if (!v) return;
+        var nv = v.replace(/\s+/g, " ").trim();
+        if (map[nv] != null) el.setAttribute(a, map[nv]);
+      });
+    });
+  }
+
+  function translateToast(l) {
+    var t = document.getElementById("toast");
+    if (!t || !isNew(l)) return;
+    var pre = "已複製：";
+    if (t.textContent.indexOf(pre) === 0) {
+      t.textContent = TPL[l].copied + t.textContent.slice(pre.length);
+    }
+  }
+
+  function applyI18n8() {
+    var l = curLang();
+    syncHtml(l);
+    document.title = TITLES[l] || TITLES.mix;
+    if (isNew(l)) {
+      applyKeys(l);
+      translateTree(document.body, l);
+      translateToast(l);
+    }
+    updateMenu();
+  }
+
+  /* MutationObserver：原站每次 renderAll / openProduct / 展开 / toast 后自动补译 */
+  var observer = null, scheduled = false;
+  function runApply() {
+    if (observer) observer.disconnect();
+    try { applyI18n8(); } catch (e) {}
+    if (observer) observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+  function scheduleApply() {
+    if (scheduled) return;
+    scheduled = true;
+    setTimeout(function () { scheduled = false; runApply(); }, 70);
+  }
+
+  /* 邮件咨询链接：按当前语言重写 subject/body（捕获阶段，先于原统计委托） */
+  document.addEventListener("click", function (e) {
+    var a0 = e.target && e.target.closest && e.target.closest('a[href^="mailto:"]');
+    if (!a0) return;
+    var l = curLang();
+    if (!isNew(l)) return;
+    try {
+      var href = a0.getAttribute("href") || "";
+      var addr = href.replace(/^mailto:/i, "").split("?")[0];
+      var name = "", price = "";
+      var dn = document.getElementById("dtName");
+      if (dn) {
+        var c = dn.cloneNode(true);
+        qsa(EN_SPANS, c).forEach(function (s) { s.parentNode && s.parentNode.removeChild(s); });
+        name = c.textContent.replace(/\s+/g, " ").trim();
+      }
+      var tt = api();
+      if (tt.cur && tt.cur.price_text) {
+        price = String(tt.cur.price_text).replace(/\s*起\s*$/, "").replace(/^from\s+/i, "").trim();
+      } else {
+        var dp = document.getElementById("dtPrice");
+        if (dp) price = dp.textContent.replace(/\s+/g, " ").trim();
+      }
+      var sub = TPL[l].mailSubject.replace("{name}", name);
+      var body = TPL[l].mailBody.replace("{name}", name).replace("{price}", price);
+      a0.setAttribute("href", "mailto:" + addr + "?subject=" + encodeURIComponent(sub) + "&body=" + encodeURIComponent(body));
+    } catch (err) {}
+  }, true);
+
+  /* ---------- 语言下拉 ---------- */
+  var menu = null, currentBtn = null;
+  function updateUrl(code) {
+    var u = new URL(location.href);
+    u.searchParams.set("lang", INT2URL[code] || code);
+    history.replaceState(null, "", u.toString());
+  }
+  function setLang(code) {
+    if (ALL.indexOf(code) < 0) code = "mix";
+    try { localStorage.setItem("tongtai_lang", code); } catch (e) {}
+    try { updateUrl(code); } catch (e) {}
+    /* 译文层为 DOM 替换式，整页重载可让原站按新语言全新渲染，避免阿语等译文残留 */
+    try {
+      location.reload();
+    } catch (e) {
+      var a = api();
+      if (a.LANG) a.LANG.mode = code;
+      if (a.renderAll) { try { a.renderAll(); } catch (e2) {} }
+      runApply();
+      updateMenu();
+    }
+  }
+
+  function positionMenu() {
+    if (!menu || !currentBtn) return;
+    var r = currentBtn.getBoundingClientRect();
+    var mw = menu.offsetWidth || 200, mh = menu.offsetHeight || 300;
+    var vw = window.innerWidth, vh = window.innerHeight, gap = 8;
+    var rtl = document.documentElement.dir === "rtl";
+    var left = rtl ? (r.right - mw) : r.left;
+    left = Math.max(8, Math.min(left, vw - mw - 8));
+    var top = r.bottom + gap;
+    if (top + mh > vh - 8 && r.top - gap - mh > 8) top = r.top - gap - mh;
+    menu.style.left = left + "px";
+    menu.style.top = top + "px";
+  }
+  function setMenu(open) {
+    if (!menu) return;
+    menu.hidden = !open;
+    if (currentBtn) currentBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    var host = document.getElementById("langSwitch");
+    if (host) host.classList.toggle("tt-open", open);
+    if (open) positionMenu();
+  }
+  function updateMenu() {
+    var l = curLang();
+    var nameEl = document.getElementById("ttLangName");
+    if (nameEl) nameEl.textContent = (l === "mix" ? MIX_SHORT[l] : NAMES[l]) || l;
+    if (currentBtn) currentBtn.setAttribute("aria-expanded", menu && !menu.hidden ? "true" : "false");
+    qsa("#ttLangMenu [data-lang]").forEach(function (b) {
+      var code = b.getAttribute("data-lang");
+      var on = code === l;
+      b.setAttribute("aria-selected", on ? "true" : "false");
+      b.classList.toggle("on", on);
+      var nm = b.querySelector(".tt-lm-name");
+      if (nm && code === "mix") nm.textContent = MIX_FULL[l] || NAMES.mix;
+    });
+  }
+
+  function buildMenu() {
+    var host = document.getElementById("langSwitch");
+    if (!host || host.__ttBuilt) return;
+    host.__ttBuilt = true;
+    host.classList.add("tt-lang");
+    host.innerHTML =
+      '<button type="button" class="tt-lang-current" id="ttLangCurrent" aria-haspopup="listbox" aria-expanded="false" aria-controls="ttLangMenu">' +
+      '<svg class="tt-globe" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>' +
+      '<span class="tt-lang-name" id="ttLangName"></span>' +
+      '<svg class="tt-caret" viewBox="0 0 12 8" width="10" height="7" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+      '</button>';
+    currentBtn = document.getElementById("ttLangCurrent");
+
+    menu = document.createElement("div");
+    menu.className = "tt-lang-menu";
+    menu.id = "ttLangMenu";
+    menu.setAttribute("role", "listbox");
+    menu.setAttribute("aria-label", "Language");
+    menu.hidden = true;
+    ALL.forEach(function (code) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.setAttribute("role", "option");
+      b.setAttribute("data-lang", code);
+      if (code === "mix") b.className = "tt-lm-mix";
+      var nm = document.createElement("span");
+      nm.className = "tt-lm-name";
+      nm.textContent = code === "mix" ? MIX_FULL[curLang()] : NAMES[code];
+      var cd = document.createElement("span");
+      cd.className = "tt-lm-code";
+      cd.textContent = CODES[code];
+      b.appendChild(nm); b.appendChild(cd);
+      b.addEventListener("click", function () { setLang(code); setMenu(false); try { currentBtn.focus(); } catch (e) {} });
+      menu.appendChild(b);
+    });
+    document.body.appendChild(menu);
+
+    currentBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setMenu(menu.hidden);
+    });
+    document.addEventListener("click", function (e) {
+      if (!menu || menu.hidden) return;
+      if (menu.contains(e.target) || host.contains(e.target)) return;
+      setMenu(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && menu && !menu.hidden) { setMenu(false); try { currentBtn.focus(); } catch (err) {} }
+    });
+    window.addEventListener("resize", function () { setMenu(false); });
+    window.addEventListener("scroll", function () { if (menu && !menu.hidden) setMenu(false); }, true);
+
+    updateMenu();
+  }
+
+  function readUrlLang() {
+    try {
+      var p = new URLSearchParams(location.search).get("lang");
+      if (!p) return null;
+      if (URL2INT[p]) return URL2INT[p];
+      var low = p.toLowerCase();
+      if (URL2INT[low]) return URL2INT[low];
+      if (ALL.indexOf(p) >= 0) return p;       // 兼容直接传内部码 zhcn/zhtw/en/ar/.../mix
+      if (ALL.indexOf(low) >= 0) return low;
+    } catch (e) {}
+    return null;
+  }
+  function initUrlLang() {
+    var code = readUrlLang();
+    if (!code) return false;
+    var a = api();
+    if (a.LANG && a.LANG.mode !== code) {
+      a.LANG.mode = code;
+      try { localStorage.setItem("tongtai_lang", code); } catch (e) {}
+      return true;
+    }
+    try { localStorage.setItem("tongtai_lang", code); } catch (e) {}
+    return false;
+  }
+
+  function injectCss() {
+    var css = [
+      "#langSwitch.tt-lang{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line,rgba(156,59,44,.18));border-radius:999px;padding:3px;background:rgba(255,255,255,.45);margin:0}",
+      "#langSwitch.tt-lang .tt-lang-current{display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;font-family:var(--sans,'PingFang TC','Microsoft JhengHei',system-ui,sans-serif);font-size:11.5px;letter-spacing:.04em;color:#6c655c;padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap;line-height:1.2;max-width:46vw}",
+      "#langSwitch.tt-lang .tt-lang-current:hover,#langSwitch.tt-lang.tt-open .tt-lang-current{color:#2c271f;background:rgba(156,59,44,.08)}",
+      "#langSwitch.tt-lang .tt-globe{flex:0 0 auto;opacity:.85}",
+      "#langSwitch.tt-lang .tt-caret{flex:0 0 auto;transition:transform .25s ease}",
+      "#langSwitch.tt-lang.tt-open .tt-caret{transform:rotate(180deg)}",
+      "#ttLangName{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}",
+      ".tt-lang-menu{position:fixed;z-index:1250;width:max-content;min-width:196px;max-width:calc(100vw - 16px);max-height:min(70vh,430px);overflow-y:auto;padding:6px;margin:0;background:#fffdf8;border:1px solid #e6e0d6;border-radius:10px;box-shadow:0 20px 44px -20px rgba(60,45,20,.5);animation:ttLangIn .16s ease-out}",
+      "@keyframes ttLangIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}",
+      ".tt-lang-menu[hidden]{display:none}",
+      ".tt-lang-menu button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:9px 11px;font-family:var(--sans,'PingFang TC','Microsoft JhengHei',system-ui,sans-serif);font-size:13px;line-height:1.3;letter-spacing:.02em;color:#2c271f;text-align:start;border:0;border-radius:7px;white-space:nowrap;cursor:pointer;background:transparent;transition:background .18s ease,color .18s ease}",
+      ".tt-lang-menu button:hover,.tt-lang-menu button:focus-visible{background:rgba(156,59,44,.1);color:#9c3b2c;outline:none}",
+      ".tt-lang-menu button[aria-selected='true']{color:#9c3b2c;font-weight:600}",
+      ".tt-lang-menu button[aria-selected='true'] .tt-lm-name::before{content:'✓';margin-inline-end:8px;font-size:11px}",
+      ".tt-lm-code{font-size:9.5px;letter-spacing:.14em;color:#8d857a;opacity:.85;flex:0 0 auto}",
+      ".tt-lang-menu button[aria-selected='true'] .tt-lm-code{color:#9c3b2c;opacity:1}",
+      ".tt-lang-menu button.tt-lm-mix{border-bottom:1px solid #e6e0d6;border-radius:0;margin-bottom:4px;padding-bottom:11px}",
+      "@media (max-width:560px){#langSwitch.tt-lang .tt-lang-current{font-size:11px;padding:5px 9px;max-width:40vw}.tt-lang-menu{min-width:180px;max-width:82vw}}",
+      "@media (max-width:400px){#langSwitch.tt-lang .tt-lang-current{max-width:34vw}}",
+      "html[dir='rtl'] body{font-family:'Segoe UI',Tahoma,'Noto Naskh Arabic','PingFang TC','Microsoft JhengHei',system-ui,sans-serif}",
+      "html[dir='rtl'] .gal-prev{left:auto;right:10px}",
+      "html[dir='rtl'] .gal-next{right:auto;left:10px}",
+      "html[dir='rtl'] .facts-btn,html[dir='rtl'] .sec-aside,html[dir='rtl'] .cat-from,html[dir='rtl'] .adm-tabs{margin-left:0;margin-right:auto}",
+      "html[dir='rtl'] .card-price,html[dir='rtl'] .feat-price,html[dir='rtl'] .svc-price,html[dir='rtl'] #dtPrice,html[dir='rtl'] .card-sku,html[dir='rtl'] .ct-v,html[dir='rtl'] .pay-link,html[dir='rtl'] #dtSku{direction:ltr;unicode-bidi:isolate}",
+      "html[dir='rtl'] .tt-lang-menu button{text-align:right}"
+    ].join("\n");
+    var st = document.createElement("style");
+    st.id = "tt-i18n8-css";
+    st.textContent = css;
+    document.head.appendChild(st);
+  }
+
+  function boot() {
+    injectCss();
+    var urlChanged = initUrlLang();
+    buildMenu();
+    if (urlChanged) {
+      var a = api();
+      if (a.renderAll) { try { a.renderAll(); } catch (e) {} }
+    }
+    observer = new MutationObserver(scheduleApply);
+    runApply();
+    document.documentElement.setAttribute("data-ttboot", window.__TT ? "ok" : ("noapi:" + (window.__TT_ERR || "")));
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+
 </script>
 </body>
 </html>
